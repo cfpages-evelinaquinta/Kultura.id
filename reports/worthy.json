@@ -1,0 +1,298 @@
+{
+  "site": "https://kultura.id",
+  "generated": "2026-12-10",
+  "urls": [
+    {
+      "url": "/aussie/",
+      "score": 90
+    },
+    {
+      "url": "/bensu/",
+      "score": 90
+    },
+    {
+      "url": "/berita/",
+      "score": 85
+    },
+    {
+      "url": "/berita/page/13/",
+      "score": 85
+    },
+    {
+      "url": "/berita/page/14/",
+      "score": 85
+    },
+    {
+      "url": "/berita/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/berita/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/",
+      "score": 90
+    },
+    {
+      "url": "/kebun/agroforestri/",
+      "score": 87
+    },
+    {
+      "url": "/kebun/anggrek/",
+      "score": 87
+    },
+    {
+      "url": "/kebun/bambu/",
+      "score": 87
+    },
+    {
+      "url": "/kebun/bonsai/",
+      "score": 87
+    },
+    {
+      "url": "/kebun/cabai/",
+      "score": 87
+    },
+    {
+      "url": "/kebun/cengkeh/",
+      "score": 87
+    },
+    {
+      "url": "/kebun/durian/",
+      "score": 87
+    },
+    {
+      "url": "/kebun/",
+      "score": 94
+    },
+    {
+      "url": "/kebun/jagung/",
+      "score": 90
+    },
+    {
+      "url": "/kebun/jahe/",
+      "score": 87
+    },
+    {
+      "url": "/kebun/jati/",
+      "score": 87
+    },
+    {
+      "url": "/kebun/jeruk/",
+      "score": 87
+    },
+    {
+      "url": "/kebun/kakao/",
+      "score": 87
+    },
+    {
+      "url": "/kebun/karet/",
+      "score": 87
+    },
+    {
+      "url": "/kebun/kedelai/",
+      "score": 87
+    },
+    {
+      "url": "/kebun/kelapa-sawit/",
+      "score": 90
+    },
+    {
+      "url": "/kebun/kelapa/",
+      "score": 87
+    },
+    {
+      "url": "/kebun/kentang/",
+      "score": 87
+    },
+    {
+      "url": "/kebun/kopi/",
+      "score": 90
+    },
+    {
+      "url": "/kebun/kunyit/",
+      "score": 87
+    },
+    {
+      "url": "/kebun/lada/",
+      "score": 90
+    },
+    {
+      "url": "/kebun/lidah-buaya/",
+      "score": 87
+    },
+    {
+      "url": "/kebun/mahoni/",
+      "score": 87
+    },
+    {
+      "url": "/kebun/mangga/",
+      "score": 90
+    },
+    {
+      "url": "/kebun/mawar/",
+      "score": 90
+    },
+    {
+      "url": "/kebun/melati/",
+      "score": 90
+    },
+    {
+      "url": "/kebun/nanas/",
+      "score": 87
+    },
+    {
+      "url": "/kebun/pala/",
+      "score": 87
+    },
+    {
+      "url": "/kebun/pekarangan/",
+      "score": 87
+    },
+    {
+      "url": "/kebun/pisang/",
+      "score": 87
+    },
+    {
+      "url": "/kebun/sengon/",
+      "score": 87
+    },
+    {
+      "url": "/kebun/serai/",
+      "score": 87
+    },
+    {
+      "url": "/kebun/singkong/",
+      "score": 90
+    },
+    {
+      "url": "/kebun/tebu/",
+      "score": 90
+    },
+    {
+      "url": "/kebun/teh/",
+      "score": 90
+    },
+    {
+      "url": "/kebun/tembakau/",
+      "score": 87
+    },
+    {
+      "url": "/kebun/tomat/",
+      "score": 90
+    },
+    {
+      "url": "/kebun/vanili/",
+      "score": 90
+    },
+    {
+      "url": "/kojien/",
+      "score": 90
+    },
+    {
+      "url": "/kontak-kami/",
+      "score": 90
+    },
+    {
+      "url": "/penyakit/akar-lemah/",
+      "score": 90
+    },
+    {
+      "url": "/penyakit/antraknosa/",
+      "score": 87
+    },
+    {
+      "url": "/penyakit/batang-pelapuk/",
+      "score": 87
+    },
+    {
+      "url": "/penyakit/bercak-daun/",
+      "score": 90
+    },
+    {
+      "url": "/penyakit/busuk-akar/",
+      "score": 90
+    },
+    {
+      "url": "/penyakit/busuk-batang/",
+      "score": 87
+    },
+    {
+      "url": "/penyakit/busuk-buah/",
+      "score": 87
+    },
+    {
+      "url": "/penyakit/busuk-pucuk/",
+      "score": 90
+    },
+    {
+      "url": "/penyakit/busuk-rimpang/",
+      "score": 87
+    },
+    {
+      "url": "/penyakit/busuk-umbi/",
+      "score": 87
+    },
+    {
+      "url": "/penyakit/daun-kuning/",
+      "score": 87
+    },
+    {
+      "url": "/penyakit/ganoderma/",
+      "score": 87
+    },
+    {
+      "url": "/penyakit/gugur-daun/",
+      "score": 87
+    },
+    {
+      "url": "/penyakit/",
+      "score": 94
+    },
+    {
+      "url": "/penyakit/jamur-akar-putih/",
+      "score": 87
+    },
+    {
+      "url": "/penyakit/jamur-daun/",
+      "score": 87
+    },
+    {
+      "url": "/penyakit/jamur-pada-media-tanam/",
+      "score": 87
+    },
+    {
+      "url": "/penyakit/jamur-tanah-campuran/",
+      "score": 87
+    },
+    {
+      "url": "/penyakit/karat-daun/",
+      "score": 87
+    },
+    {
+      "url": "/penyakit/layu-bakteri/",
+      "score": 87
+    },
+    {
+      "url": "/penyakit/layu-fusarium/",
+      "score": 87
+    },
+    {
+      "url": "/penyakit/layu-jamur/",
+      "score": 87
+    },
+    {
+      "url": "/penyakit/rebah-semai-damping-off/",
+      "score": 87
+    },
+    {
+      "url": "/tentang-kami/",
+      "score": 94
+    },
+    {
+      "url": "/testi/",
+      "score": 90
+    }
+  ]
+}
